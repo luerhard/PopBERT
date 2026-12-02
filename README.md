@@ -1,3 +1,7 @@
+# Model
+
+The trained PopBERT model is available on Hugging Face: [luerhard/PopBERT](https://huggingface.co/luerhard/PopBERT).
+
 # Hardware
 
 All code except `code/02-create_gbert_model.ipynb` and `code/04-make_predictions.ipynb` was run on an Apple M3 Pro, 18 GB RAM und MacOS 14.4.1
